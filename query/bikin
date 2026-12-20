@@ -1,0 +1,40 @@
+CREATE DATABASE steam;
+GO
+USE steam;
+GO
+
+CREATE TABLE dim_game (
+    id_game     INT PRIMARY KEY,
+    nama        VARCHAR(100),
+    aka   VARCHAR(30),
+    genre       VARCHAR(20)
+);
+
+CREATE TABLE dim_date (
+    id_tanggal  INT PRIMARY KEY,
+    tanggal     DATE,
+    tahun       INT,
+    bulan       INT,
+    nama_bulan  VARCHAR(20),
+    minggu      INT,
+    no_hari     INT,
+    hari        VARCHAR(15),
+    weekend     BIT
+);
+
+CREATE TABLE dim_time (
+    id_waktu    INT PRIMARY KEY,
+    waktu       CHAR(5),
+    jam         INT,
+    menit       INT,
+    tipe_hari   VARCHAR(20)
+);
+
+CREATE TABLE fact_player (
+    id          BIGINT PRIMARY KEY,
+    id_game     INT FOREIGN KEY REFERENCES dim_game(id_game),
+    id_tanggal  INT FOREIGN KEY REFERENCES dim_date(id_tanggal),
+    id_waktu    INT FOREIGN KEY REFERENCES dim_time(id_waktu),
+    jumlah      INT
+);
+GO

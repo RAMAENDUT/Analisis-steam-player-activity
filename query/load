@@ -1,0 +1,50 @@
+use steam;
+GO
+
+BULK INSERT dim_game
+FROM 'D:\BI\UAS\Data\data rill\hasil\db\dim_game.csv'
+WITH (
+    FORMAT = 'CSV',
+    FIRSTROW = 2,
+    FIELDTERMINATOR = ',',
+    ROWTERMINATOR = '\n',
+    CODEPAGE = '65001',
+    TABLOCK
+);
+GO
+
+BULK INSERT dim_date
+FROM 'D:\BI\UAS\Data\data rill\hasil\db\dim_date.csv'
+WITH (
+    FORMAT = 'CSV',
+    FIRSTROW = 2,
+    FIELDTERMINATOR = ',',
+    ROWTERMINATOR = '\n',
+    CODEPAGE = '65001',
+    TABLOCK
+);
+GO
+
+BULK INSERT dim_time
+FROM 'D:\BI\UAS\Data\data rill\hasil\db\dim_time.csv'
+WITH (
+    FORMAT = 'CSV',
+    FIRSTROW = 2,
+    FIELDTERMINATOR = ',',
+    ROWTERMINATOR = '\n',
+    CODEPAGE = '65001',
+    TABLOCK
+);
+GO
+
+BULK INSERT fact_player
+FROM 'D:\BI\UAS\Data\data rill\hasil\db\fact_player.csv'
+WITH (
+    FORMAT = 'CSV',
+    FIRSTROW = 2,
+    FIELDTERMINATOR = ',',
+    ROWTERMINATOR = '\n',
+    CODEPAGE = '65001',
+    TABLOCK
+);
+GO

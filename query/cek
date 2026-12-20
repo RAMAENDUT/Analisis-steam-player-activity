@@ -1,0 +1,7 @@
+SELECT 'dim_game'    AS tabel, COUNT(*) AS jumlah_baris FROM dim_game
+UNION ALL
+SELECT 'dim_date',             COUNT(*) FROM dim_date
+UNION ALL
+SELECT 'dim_time',             COUNT(*) FROM dim_time
+UNION ALL
+SELECT 'fact_player',          COUNT(*) FROM fact_player;
