@@ -72,11 +72,20 @@ Pastikan perangkat lunak berikut sudah terpasang di komputer Anda:
 ### Tahap 1: Pasang Python 3 dan dependensi notebook(skip jika sudah ada)
       pip install pandas numpy
 
-### Tahap 2: Membuat Database & Tabel di SQL Server (SSMS)
+### Tahap 2: CLone project
+1. Buat folder Project
+2. Buka CMD di direktori project
+3. git clone https://github.com/RAMAENDUT/Analisis-steam-player-activity.git
+4. untuk pemula bisa langsung download zip saja lalu extract
+
+### Tahap 3: Preprocessing
+1. Run all ipynb
+
+### Tahap 4: Membuat Database & Tabel di SQL Server (SSMS)
 1. Buka **SSMS** dan hubungkan ke instance SQL Server lokal.
 2. jalankan `query/bikin` untuk membuat database dan tabel.
 3. Sesuaikan path pada `query/load` agar menunjuk ke file di `hasil/db/`
 4. Jalankan `query/cek` untuk memeriksa hasil pemuatan data.
 
 
-### Tahap 6: connect ke power BI dan buat dashboard mu sendiri
+### Tahap 4: connect ke power BI dan buat dashboard mu sendiri
