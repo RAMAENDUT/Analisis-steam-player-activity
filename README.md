@@ -75,7 +75,7 @@ Pastikan perangkat lunak berikut sudah terpasang di komputer Anda:
 ### Tahap 2: CLone project
 1. Buat folder Project
 2. Buka CMD di direktori project
-3. git clone https://github.com/RAMAENDUT/Analisis-steam-player-activity.git
+3. git clone https://github.com/RAMAENDUT/Analisis-steam-player-activity
 4. untuk pemula bisa langsung download zip saja lalu extract
 
 ### Tahap 3: Preprocessing
