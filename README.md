@@ -1,6 +1,6 @@
-# Steam Pulse BI: Analisis Pola Aktivitas Pemain Steam untuk Identifikasi Waktu Puncak
+# Analisis Pola Aktivitas Pemain Steam untuk Identifikasi Waktu Puncak
 
-Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Business Intelligence** — Program Studi Informatika, Fakultas Teknik, **Universitas Sultan Ageng Tirtayasa (2026)**.
+Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Business Intelligence** Program Studi Informatika, Fakultas Teknik, **Universitas Sultan Ageng Tirtayasa (2026)**.
 
 Disusun oleh **Kelompok 2**:
 * **Royhan Muhammad Al Biruni** (3337220021)
